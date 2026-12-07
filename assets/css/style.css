@@ -248,7 +248,7 @@ button { font: inherit; }
 /* ---------- Héros (accueil) ---------- */
 .hero { min-height: 88vh; position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: center; padding: 72px 0 64px; }
 .hero-bg-image {
-  position: absolute; inset: 0; background-image: url("/hero-bg.png"); background-size: cover;
+  position: absolute; inset: 0; background-image: url("../../hero-bg.png"); background-size: cover;
   background-position: right center; background-repeat: no-repeat; z-index: 0; animation: hero-zoom 14s ease-out forwards;
   background-color: var(--navy);
 }
